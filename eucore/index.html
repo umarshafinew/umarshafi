@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Umar Shafi - Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      padding: 20px;
+      background-color: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: relative;
+      justify-content: space-between;
+    }
+
+    header img#profile {
+      width: 100px; /* passport size */
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    header img#banner {
+      height: 100px;
+      margin-left: 20px;
+      flex: 1;
+      object-fit: contain; /* proper visualization */
+    }
+
+    /* Social media section */
+    .socials {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 5px;
+      margin-left: 20px;
+    }
+
+    .socials span {
+      font-weight: bold;
+      color: #0077b6;
+      margin-bottom: 5px;
+    }
+
+    .socials a {
+      text-decoration: none;
+      color: #fff;
+      background-color: #0077b6;
+      padding: 5px 10px;
+      border-radius: 4px;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    .socials a:hover {
+      background-color: #023e8a;
+    }
+
+    nav {
+      background: #0077b6;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 6px 12px;
+      border-radius: 4px;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #023e8a;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #0077b6;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card a {
+      color: #0077b6;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 10px;
+    }
+
+    .card a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #023e8a;
+      color: #fff;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      header img#banner {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 10px;
+      }
+      .socials {
+        flex-direction: row;
+        margin-top: 10px;
+        width: 100%;
+        justify-content: space-around;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="umar.png" alt="Umar Shafi" id="profile">
+    <img src="eu-core-banner.png" alt="EU-CORE Banner" id="banner">
+
+    <!-- Social media -->
+    <div class="socials">
+      <span>Social Media:</span>
+      <a href="https://www.linkedin.com/in/umar-shafi-8934991ab/" target="_blank">LinkedIn</a>
+      <a href="https://x.com/Umar43340039873" target="_blank">X (Twitter)</a>
+      <a href="https://www.instagram.com/umarshafi__" target="_blank">Instagram</a>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#certifications">Certifications</a>
+    <a href="#projects">Other Projects</a>
+    <a href="#internships">Internships</a>
+    <a href="#other-documents">Other Documents</a>
+  </nav>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <div class="cards">
+      <div class="card">
+        Solar System Design Course<br>
+        <a href="https://coursera.org/account/accomplishments/records/7VUBRSO8UJMW" target="_blank">View Certificate</a>
+      </div>
+      <div class="card">
+        Control System Analysis<br>
+        <a href="https://www.coursera.org/account/accomplishments/records/CIF4YHQL7OX7" target="_blank">View Certificate</a>
+      </div>
+      <div class="card">
+        Programming for Everybody (Python)<br>
+        <a href="https://www.coursera.org/account/accomplishments/records/V4HUM5T7LTIW" target="_blank">View Certificate</a>
+      </div>
+      <div class="card">
+        AI for Everyone<br>
+        <a href="https://www.coursera.org/account/accomplishments/records/Y0OJUOE187WL" target="_blank">View Certificate</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="cards">
+      <div class="card">
+        Solar Azimuth, Zenith & DNI Calculation Model<br>
+        <a href="https://drive.google.com/file/d/16CLvXzhZTEfK4e0H50SAQs-hSEvVHSWc/view?usp=sharing" target="_blank">View Project</a>
+      </div>
+      <div class="card">
+        Machine Learning-based Predictive Control for Solar PV Systems<br>
+        <a href="https://drive.google.com/file/d/10vEIWk9lfYLiCAHP4GDqOLWJzcBRVYdD/view?usp=sharing" target="_blank">View Project</a>
+      </div>
+      <div class="card">
+        Solar PV System Design<br>
+        <a href="https://drive.google.com/file/d/1ozHMUw5wGkB9He5aKwpf7Qbc234ZAGXe/view?usp=sharing" target="_blank">View Project</a>
+      </div>
+      <div class="card">
+        Energy Audit<br>
+        <a href="https://drive.google.com/file/d/1sY5Y9r5B1iCNy3lDIDbXUKcYVEXaW1m-/view?usp=sharing" target="_blank">View Project</a>
+      </div>
+      <div class="card">
+        Energy and Conservation Management<br>
+        <a href="https://drive.google.com/file/d/1dl8ZjH-zrPO9K1SEz1z5-wpL1-qxOsOp/view?usp=sharing" target="_blank">View Project</a>
+      </div>
+      <div class="card">
+        Condition Monitoring of Rotary Machines<br>
+        <a href="https://drive.google.com/file/d/1eyyYHbr4FYkdpnZPbS88BcutauAmCOlg/view?usp=sharing" target="_blank">View Project</a>
+      </div>
+      <div class="card">
+        Repair & Maintenance of Temperature Measurement Unit<br>
+        <a href="https://drive.google.com/file/d/1M0sWG74yLVviUnzEDN_kLGQ0g_k7qZdB/view?usp=sharing" target="_blank">View Project</a>
+      </div>
+      <div class="card">
+        Comparative Study: Hill-1948 vs Von Mises Yield Criterion<br>
+        <a href="https://drive.google.com/file/d/1NQ-iLvaGU-yWdxcxz4i0pLvaKyBqi1SG/view?usp=sharing" target="_blank">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Internships -->
+  <section id="internships">
+    <h2>Internships</h2>
+    <div class="cards">
+      <div class="card">
+        3.2 MW Kathayi Hydroelectric Project<br>
+        <a href="https://drive.google.com/file/d/1dnM6yMWR9UT_OX7ZmeasrkloIeKrKLJv/view?usp=sharing" target="_blank">View Certificate</a><br>
+        <a href="https://drive.google.com/drive/folders/1ott-kCz8HttgPSItfFMzFk-u-hnCizPG?usp=sharing" target="_blank">View Videos</a>
+      </div>
+      <div class="card">
+        NPPMCL Internship (Ongoing)<br>
+        Continuation certificate available on request.
+      </div>
+    </div>
+  </section>
+
+  <!-- Other Documents -->
+  <section id="other-documents">
+    <h2>Other Documents</h2>
+    <div class="cards">
+      <div class="card">
+        Course Details File<br>
+        <a href="https://drive.google.com/file/d/1QkORRdMdwwSecsiabwmXsxZphN3hEOb2/view?usp=sharing" target="_blank">View File</a>
+      </div>
+      <div class="card">
+        SolidWorks (Delphic CUP, Department Competition)<br>
+        <a href="https://drive.google.com/file/d/1dQkLpKVGM0ByUPxA3B6hL-FPDSt0idug/view?usp=sharing" target="_blank">View Certificate</a><br>
+        <a href="https://www.instagram.com/p/DK7U1YpIRGN/" target="_blank">View Instagram Post</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 Umar Shafi | Portfolio
+  </footer>
+
+</body>
+</html>
